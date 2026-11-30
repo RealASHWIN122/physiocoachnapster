@@ -1,0 +1,26 @@
+{
+  "exerciseId": "bird_dog",
+  "name": "Quadruped Bird-Dog",
+  "videoUrl": "/videos/bird_dog.mp4",
+  "humanVideoUrl": "/videos/human/bird_dog_human.mp4",
+  "youtubeVideoId": "pJJg4y2V548",
+  "youtubeTitle": "MedBridge PT — How to Do the Bird-Dog Exercise",
+  "cues": [
+    {
+      "timestamp": 2.0,
+      "visual_cue": "Wrists stack directly under shoulders and knees align at 90 degrees under hips in a neutral tabletop posture."
+    },
+    {
+      "timestamp": 4.0,
+      "visual_cue": "Spine stays neutral with core braced as right arm and left leg extend parallel to the floor."
+    },
+    {
+      "timestamp": 6.0,
+      "visual_cue": "Back heel presses straight backward with glute engaged while avoiding lumbar arch or pelvic rotation."
+    },
+    {
+      "timestamp": 8.0,
+      "visual_cue": "Hand and knee return smoothly to the mat under full core control before alternating sides."
+    }
+  ]
+}

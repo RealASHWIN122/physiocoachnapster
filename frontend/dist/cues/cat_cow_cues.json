@@ -1,0 +1,26 @@
+{
+  "exerciseId": "cat_cow",
+  "name": "Segmental Cat-Cow Spinal Mobilization",
+  "videoUrl": "/videos/cat_cow.mp4",
+  "humanVideoUrl": "/videos/human/cat_cow_human.mp4",
+  "youtubeVideoId": "T0MsxeAROUQ",
+  "youtubeTitle": "MedBridge PT — How to Do the Cat-Cow Stretch",
+  "cues": [
+    {
+      "timestamp": 2.0,
+      "visual_cue": "Pelvis tilts anteriorly from the tailbone first, creating a gentle thoracic extension while shoulders draw away from the ears."
+    },
+    {
+      "timestamp": 4.0,
+      "visual_cue": "Tailbone tucks smoothly under as the mid-back rounds upward toward the ceiling to decompress the lumbar segments."
+    },
+    {
+      "timestamp": 6.0,
+      "visual_cue": "Neck relaxes with chin drawing lightly inward so the entire spine flexes evenly without forcing end-range pressure."
+    },
+    {
+      "timestamp": 8.0,
+      "visual_cue": "Spine returns vertebra-by-vertebra to a balanced neutral tabletop position synchronized with a slow exhale."
+    }
+  ]
+}

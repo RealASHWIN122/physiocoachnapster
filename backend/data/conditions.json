@@ -1,0 +1,41 @@
+{
+  "lumbar_flexion_compensation": {
+    "label": "Lower Back / Lumbar Overload (Forward Bend Compensation)",
+    "biomechanical_summary": "During forward trunk flexion, hip hinge contribution was limited (<45° pelvis tilt) with excessive lumbar spinal rounding (trunk lean >68°) and protective knee lock, shifting mechanical shear load onto the lower lumbar spine.",
+    "follow_up_script": [
+      "I noticed on your forward bend that your lower back is doing most of the heavy lifting while your hips stay fairly guarded. Does that pull feel more like a tight band across your lower back, or deep stiffness in the backs of your thighs?",
+      "When you wake up in the morning or stand up after sitting at a desk for a long stretch, does that stiffness take several minutes to warm up and loosen?",
+      "Before we try a gentle movement together—just for your safety—are you experiencing any numbness, pins-and-needles tingling, sharp pain shooting down your leg past the knee, or did this start from a sudden fall or injury?"
+    ],
+    "recommended_exercises": [
+      "cat_cow",
+      "bird_dog"
+    ]
+  },
+  "shoulder_impingement_pattern": {
+    "label": "Anterior Shoulder / Scapular Shrug (Overhead Reach Restriction)",
+    "biomechanical_summary": "During bilateral overhead reach, upper trapezius elevation initiated early at ~105° humeral abduction with 18° right-to-left wrist-to-shoulder elevation asymmetry and compensatory lumbar arch to clear the overhead plane.",
+    "follow_up_script": [
+      "Watching your overhead reach, I saw your shoulder blade shrug upward toward your ear right as your arm passed shoulder height. Do you feel a pinch at the front or top of your shoulder in that middle arc, or just a block in mobility?",
+      "Does reaching overhead into a cabinet or sleeping on that side tend to aggravate the discomfort toward the end of the day?",
+      "For your safety before we move into a guided exercise: are you feeling any numbness or tingling radiating down your arm into your fingers, neck pain, or did this come on after a sudden impact or dislocation?"
+    ],
+    "recommended_exercises": [
+      "wall_angels",
+      "cat_cow"
+    ]
+  },
+  "knee_valgus_pattern": {
+    "label": "Medial Knee Collapse / Dynamic Valgus (Squat Asymmetry)",
+    "biomechanical_summary": "During the descent phase of the squat (below 65° knee flexion), the femoral tracking angle drifted medially (14.5° frontal-plane knee valgus collapse) accompanied by a lateral hip shift and reduced ankle dorsiflexion.",
+    "follow_up_script": [
+      "As you lowered into your squat, your knees drifted inward toward the midline while your hips shifted slightly to compensate. Do you notice discomfort around your kneecap when going down stairs, or more tightness around the outer hip?",
+      "Do your knees or hips start feeling fatigued or unstable after walking, running, or standing for extended periods?",
+      "Before we try a gentle corrective movement—as an important safety check—have you felt any sudden locking, giving way, swelling, numbness down the leg, or did this start with an acute twist or pop?"
+    ],
+    "recommended_exercises": [
+      "bird_dog",
+      "wall_angels"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "exerciseId": "wall_angels",
+  "name": "Scapular Wall Angels",
+  "videoUrl": "/videos/wall_angels.mp4",
+  "humanVideoUrl": "/videos/human/wall_angels_human.mp4",
+  "youtubeVideoId": "8DjCK31amn0",
+  "youtubeTitle": "FitFx PT — Wall Angels Scapular Mobility Tutorial",
+  "cues": [
+    {
+      "timestamp": 2.0,
+      "visual_cue": "Lower back and ribcage stay gently anchored against the wall with elbows bent at 90 degrees in a goalpost position."
+    },
+    {
+      "timestamp": 4.0,
+      "visual_cue": "Arms slide upward along the wall to 120 degrees while keeping the upper traps relaxed and shoulder blades depressed."
+    },
+    {
+      "timestamp": 6.0,
+      "visual_cue": "Wrists and elbows maintain light wall contact at the top of the pain-free arc without lumbar rib flare."
+    },
+    {
+      "timestamp": 8.0,
+      "visual_cue": "Elbows glide back down toward the side ribs, engaging the lower trapezius to reset scapular upward rotation."
+    }
+  ]
+}
